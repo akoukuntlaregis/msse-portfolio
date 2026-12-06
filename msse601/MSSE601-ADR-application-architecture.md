@@ -29,3 +29,30 @@ If I revisited this decision, I would validate the proposed schema against each 
 **Deliverable:** Week 5 - Project Component: Application Architecture  
 **Decision Location:** Data Design and Services sections  
 **AI Use:** I used ChatGPT to explore relational database design options and identify potentially useful entities and attributes. I evaluated the suggestions against requirements in Week 3 and Week 4, rejecting additional tables and fields that were outside the project's required scope. The final decision prioritzed the entities and relationships needed to support the Golden Bike Shop's defined functionality.
+
+# Selection of the D1 Project Driver 
+
+## Abhinav Koukuntla | MSSE610 
+
+### Context 
+At the beginning of MSSE610, our team needed to select one of the available project drivers, D1-D5, to guide our work on the Golden Bike Shop system. The choice mattered because it would determine which areas of the system we would focus on improving throughout the duration of the course. We needed to decide whether to prioritize improving essential existing functionality or focus on other areas, such as performance optimization or adding new features. 
+
+### Options 
+The options considered were D1 – extending an existing feature, D2 – a new feature, D3 – a critical failure, D4 – scale, and D5 – performance under peak. The main distinction in our discussions was whether to focus first on improving existing functionality that was important to the business or prioritizing performance improvements and additional capabilities. 
+
+### Decision 
+I chose to select the D1 – extending an existing feature as the project driver. 
+
+### Reasoning 
+I supported the D1 driver because I believed the system should first provide the essential functionality the business depends on before the team spends time optimizing performance or adding new features. Performance can be improved over time, but core functionality needs to meet the businesses' basic needs and missing functionality, or unreliable features need to be fixed before adding new features. I also believed that improving existing features would give the team a stronger foundation for later improvements. 
+
+### Consequences 
+Selecting the D1 driver gave the team a clearer direction for evaluating and improving the Golden Bike Shop system. It focused our work on existing capabilities rather than expanding the system before its core functions were good enough. The tradeoff was that performance optimization, and additional features would be a lesser priority. Those areas could be considered later once core functionality was reliable. 
+
+We should revisit this decision if the essential functionality is sufficiently addressed and performance problems or additional business needs become a higher priority. 
+
+### Evidence 
+**Week Owned:** Week 1-2. I served as the team's coordinator and documentation lead during Weeks 1-2, and I drove the discussion and recommendation to select D1 
+**Deliverable:** Week 1 Discussion Post, Week 1 and 2 Project Components 
+**Decision Location:** Week 1 Discussion Post 
+**AI Use:** AI was not used in the driver selection decision. The decision was based on my reasoning and the team's discussion, not an AI recommendation.
