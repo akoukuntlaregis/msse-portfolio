@@ -32,7 +32,7 @@ If I revisited this decision, I would validate the proposed schema against each 
 
 # Selection of the D1 Project Driver 
 
-## Abhinav Koukuntla | MSSE610 
+## Abhinav Koukuntla | MSSE610 | 12/06/2026
 
 ### Context 
 At the beginning of MSSE610, our team needed to select one of the available project drivers, D1-D5, to guide our work on the Golden Bike Shop system. The choice mattered because it would determine which areas of the system we would focus on improving throughout the duration of the course. We needed to decide whether to prioritize improving essential existing functionality or focus on other areas, such as performance optimization or adding new features. 
